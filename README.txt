@@ -1,18 +1,30 @@
-SOMPOY PHOTO SHARE – 50 YEARS (GitHub Pages)
-ชุดนี้ใช้ภาพโปสเตอร์ต้นฉบับที่ผู้ใช้แนบ โดยไม่แก้ไขข้อความ ตัวเลข วันเวลา สถานที่ โลโก้ หรือองค์ประกอบในภาพ
+SOMPOY PHOTO SHARE – 50 YEARS | Category Edition
+เว็บไซต์ Static สำหรับ GitHub Pages ไม่ใช้ฐานข้อมูลและไม่ใช้ Google Apps Script
 
 ไฟล์:
-- index.html : เว็บไซต์รับชมภาพแบบ Static
-- banner-50years.webp : ภาพโปสเตอร์ต้นฉบับที่แนบมา
+- index.html : หน้าเลือกหมวดภาพ 6 หมวด
+- banner-50years.webp : ภาพโปสเตอร์ต้นฉบับที่ผู้ใช้ให้ใช้ โดยไม่แก้ไขข้อมูลในภาพ
 
-การเผยแพร่:
-1. อัปโหลด index.html และ banner-50years.webp ไว้ที่ root ของ GitHub repository
-2. เข้า Settings > Pages
-3. เลือก Deploy from a branch
-4. เลือก branch main และ folder /(root) แล้วกด Save
-
-เว็บไซต์ไม่ใช้ฐานข้อมูลและไม่ต้องใช้ Google Apps Script
-QR Code และปุ่มเปิดอัลบั้มเชื่อมไปยัง Google Photos:
+ลิงก์อัลบั้มหลัก (ใช้งานได้ตามข้อมูลเดิม):
 https://photos.app.goo.gl/WhcHDj2rpPUSDndW7
 
-หมายเหตุ: ตรวจสอบสิทธิ์แชร์อัลบั้ม Google Photos ให้ผู้มีลิงก์เข้าชมได้
+การตั้งค่าอัลบั้มแยกหมวด:
+1. สร้างอัลบั้มแยก 6 ชุดใน Google Photos
+2. เปิดการแชร์ลิงก์ของแต่ละอัลบั้ม แล้วคัดลอกลิงก์
+3. เปิด index.html ด้วยโปรแกรมแก้ไขข้อความ
+4. ค้นหาส่วน const CATEGORY_ALBUMS = [ ... ]
+5. วางลิงก์ตามลำดับหมวด 01–06 ในเครื่องหมายอัญประกาศ เช่น
+   "https://photos.app.goo.gl/ลิงก์อัลบั้ม"
+6. บันทึกไฟล์ แล้วอัปโหลด index.html ทับไฟล์เดิมบน GitHub
+
+หากยังไม่ใส่ลิงก์ หมวดนั้นจะแสดงสถานะ "กำลังเตรียมอัลบั้ม" และไม่เปิดลิงก์ผิด
+ปุ่ม "เปิดอัลบั้มภาพทั้งหมด" เชื่อมไปยังอัลบั้มหลักเดิม
+
+การเผยแพร่ GitHub Pages:
+- อัปโหลด index.html และ banner-50years.webp ไว้ที่ root ของ repository
+- Settings > Pages > Deploy from a branch > main > /(root) > Save
+- หลังอัปโหลดภาพใหม่ หากภาพเก่ายังค้าง ให้กด Ctrl+F5 เพื่อรีเฟรชแบบล้างแคช
+
+ข้อควรตรวจสอบ:
+- ตั้งค่า Google Photos ให้ผู้ที่มีลิงก์สามารถเข้าชมได้
+- ทดสอบแต่ละลิงก์ด้วยโทรศัพท์หรือเบราว์เซอร์ที่ไม่ได้ล็อกอินบัญชีเจ้าของ
